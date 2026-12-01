@@ -1152,6 +1152,42 @@ The release also discusses the challenges that remain for physical AI, such as n
     featured: true,
   },
   {
+    id: 'n-hdt-book-chapters',
+    date: 'Nov 2026',
+    badge: 'Publication',
+    title: 'Two Book Chapters on Human Digital Twins Published by Elsevier',
+    body: 'Congratulations to Xing Wang, Travis Augenstein, Dipesh Patel, and Zeqiang Zhu on publishing two book chapters on human digital twins for collaborative manufacturing in the Elsevier book Digital and Collaborative Systems for Innovative Manufacturing.',
+    fullContent: `Congratulations to **Xing Wang**, **Travis Augenstein**, **Dipesh Patel**, and **Zeqiang Zhu**, who, together with **Yuqian Lu**, have published two book chapters on the human digital twin in the Elsevier book *Digital and Collaborative Systems for Innovative Manufacturing*.
+
+![Digital and Collaborative Systems for Innovative Manufacturing, edited by Mukund Janardhanan, S.G. Ponnambalam and J. Paulo Davim](assets/images/news/hdt-book-cover.jpg)
+
+**About the Book**
+
+Edited by **Mukund Janardhanan** (University of Warwick), **S.G. Ponnambalam** (Academy of Maritime Education and Training), and **J. Paulo Davim** (University of Aveiro), and published by Elsevier in October 2026 in the Woodhead Publishing Series in Mechanical Engineering, the book explores how digitalisation and collaboration drive innovation in manufacturing.
+
+Framed around Industry 4.0 and 5.0, it brings together recent research on the technologies, connectivity, and collaborative practices that help manufacturers raise productivity and efficiency. The book is organised in two parts: the first covers the principles, key concepts, and trends behind digital and collaborative systems, and the second turns to designing and managing collaborative manufacturing ecosystems, from supply chain integration and digital collaboration platforms to human-robot cooperation. It is written for researchers, students, engineers, and industry professionals in manufacturing.
+
+**Our Chapters**
+
+The team contributed a chapter to each part of the book:
+
+- **Foundations of the human digital twin in human-in-the-loop collaborative manufacturing systems: Concepts, frameworks, and models** (Chapter 1, pp. 3–51) introduces the concept of the human digital twin, examines the challenges of designing human digital twins for human-in-the-loop collaborative systems, and presents a taxonomy of human needs in manufacturing and how those needs map to human digital twins.
+- **Operationalizing the human digital twin: Core functions and use cases in collaborative manufacturing systems** (Chapter 5, pp. 127–168) moves from foundations to practice, covering the applications, services, and use cases of human digital twins in collaborative manufacturing.
+
+Together, the two chapters offer both the foundations and the practical side of human digital twins, a key enabler of human-centric manufacturing in which people remain at the heart of collaborative production systems.
+
+Congratulations to the team on this achievement.`,
+    resourceLinks: [
+      { label: 'Chapter: Foundations of the Human Digital Twin', url: 'https://doi.org/10.1016/B978-0-443-44189-9.00007-3', icon: 'doi' },
+      { label: 'Chapter: Operationalizing the Human Digital Twin', url: 'https://doi.org/10.1016/B978-0-443-44189-9.00001-2', icon: 'doi' },
+      { label: 'About the Book (Elsevier)', url: 'https://shop.elsevier.com/books/digital-and-collaborative-systems-for-innovative-manufacturing/janardhanan/978-0-443-44189-9', icon: 'link' },
+    ],
+    image: 'assets/images/news/hdt-book-cover.jpg',
+    linkText: 'Read more',
+    linkUrl: 'news-detail.html?id=n-hdt-book-chapters',
+    featured: true,
+  },
+  {
     id: 'n-assembly-survey-jmsy',
     date: 'Nov 2026',
     badge: 'Publication',
