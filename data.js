@@ -1119,6 +1119,39 @@ const DEFAULT_PUBLICATIONS = [
 
 const DEFAULT_NEWS = [
   {
+    id: 'n-uoa-ai-workmate',
+    date: 'Nov 2026',
+    badge: 'Media',
+    title: 'University of Auckland Media Release — Would You Trust an AI-Powered Robot to Be Your Workmate?',
+    body: 'The University of Auckland has featured our research on human-AI collaboration in manufacturing, including a user study in which 30 participants assembled a ball valve with the help of a collaborative robot.',
+    fullContent: `The University of Auckland has published a media release on our research into how people and AI-powered robots can work together, with people staying in control.
+
+![Participants in the case study assembled a ball valve with the help of a collaborative robot. Photo: William Chea](assets/images/news/uoa-media-ai-workmate.jpg)
+
+**About the Research**
+
+Dr. **Yuqian Lu**, together with Associate Professor **Lixin Jiang** (Psychology) and Associate Professor **Andrew McDaid** (Mechatronics), has developed a framework for effective human-AI collaboration in manufacturing.
+
+In a case study, 30 participants assembled a ball valve with a collaborative robot that recognised each stage of the task and handed over the right tools in response to simple voice commands. Participants could adjust how much initiative the robot took, whether it asked for confirmation before each handover, and how much it explained its actions.
+
+**Key Findings**
+
+- 77% of participants preferred the robot to anticipate their needs and hand over tools automatically.
+- 87% did not want to confirm every handover, and almost all preferred brief or no explanations.
+- Average assembly time fell from about two minutes in the first run to just over one minute by the sixth, and participants reported lower mental demand over time.
+- When the robot was deliberately programmed to hand over the wrong tool, trust dropped and assembly times rose, recovering only once the robot performed correctly again.
+
+The release also discusses the challenges that remain for physical AI, such as noisy factory environments and the privacy questions raised by speech recognition, as well as possible uses beyond manufacturing, including assistive technology in healthcare and aged care.
+
+[Read the full media release →](https://www.auckland.ac.nz/en/news/2026/11/30/would-you-trust-an-AI-powered-robot-to-be-your-workmate.html)
+
+[Explore the design framework: Working with AI →](/working-with-ai.html)`,
+    image: 'assets/images/news/uoa-media-ai-workmate.jpg',
+    linkText: 'Read more',
+    linkUrl: 'news-detail.html?id=n-uoa-ai-workmate',
+    featured: true,
+  },
+  {
     id: 'n-assembly-survey-jmsy',
     date: 'Nov 2026',
     badge: 'Publication',
